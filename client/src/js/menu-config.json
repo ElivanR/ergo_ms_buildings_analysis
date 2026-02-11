@@ -1,0 +1,11 @@
+{
+    "menuSections": [
+      {
+        "icon": "ChartBar",
+        "routeName": "BuildingAnalysis",
+        "name": "Анализ зданий",
+        "parentRoute": null,
+        "children": []
+      }
+    ]
+  }
